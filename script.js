@@ -57,3 +57,17 @@ for (let i = 0; i < 20; i++) {
     cenaFinal.appendChild(petala);
 
 }
+
+/* Trilha sonora */
+
+const trilha = document.getElementById("trilha-sonora");
+const player = document.getElementById("player");
+
+botao.addEventListener("click", function () {
+
+    trilha.hidden = false;
+
+    player.src =
+        "https://www.youtube.com/embed/Q048jwH-Euc?autoplay=1&loop=1&playlist=Q048jwH-Euc";
+
+});
