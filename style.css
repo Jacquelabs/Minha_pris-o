@@ -230,3 +230,16 @@ button:hover {
         transform: translateY(0);
     }
 }
+
+
+/* Movimento da aba superior */
+
+.envelope.aberto .aba {
+    transform: rotateX(180deg);
+}
+
+/* Garantir que elementos ocultos desapareçam */
+
+[hidden] {
+    display: none !important;
+}
