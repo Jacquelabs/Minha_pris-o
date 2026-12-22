@@ -36,3 +36,24 @@ continuar.addEventListener("click", function () {
     document.body.style.overflow = "hidden";
 
 });
+
+
+/* Gerador de pétalas */
+
+for (let i = 0; i < 20; i++) {
+
+    const petala = document.createElement("div");
+
+    petala.classList.add("petala");
+
+    petala.style.left = Math.random() * 100 + "%";
+
+    petala.style.animationDuration =
+        (Math.random() * 7 + 6) + "s";
+
+    petala.style.animationDelay =
+        Math.random() * 10 + "s";
+
+    cenaFinal.appendChild(petala);
+
+}

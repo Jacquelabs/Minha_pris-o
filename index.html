@@ -55,7 +55,109 @@
 </article>
 <section id="final" class="cena-final" hidden>
 
-    <div class="simbolo">⛓</div>
+   
+<div class="simbolo">
+
+    <svg class="arte-final" viewBox="0 0 360 200">
+
+        <defs>
+
+            <linearGradient id="metal">
+
+                <stop offset="0%" stop-color="#302828"/>
+                <stop offset="45%" stop-color="#998a80"/>
+                <stop offset="70%" stop-color="#514645"/>
+                <stop offset="100%" stop-color="#171414"/>
+
+            </linearGradient>
+
+            <g id="elo">
+
+                <ellipse
+                    rx="15"
+                    ry="7"
+                    fill="none"
+                    stroke="url(#metal)"
+                    stroke-width="4"
+                />
+
+            </g>
+
+        </defs>
+
+        <!-- Corrente esquerda -->
+
+        <g class="corrente-esquerda">
+
+            <use href="#elo" transform="translate(10 10) rotate(25)"/>
+            <use href="#elo" transform="translate(30 20) rotate(25)"/>
+            <use href="#elo" transform="translate(50 30) rotate(25)"/>
+            <use href="#elo" transform="translate(70 40) rotate(25)"/>
+            <use href="#elo" transform="translate(90 50) rotate(25)"/>
+            <use href="#elo" transform="translate(110 60) rotate(25)"/>
+            <use href="#elo" transform="translate(130 70) rotate(25)"/>
+            <use href="#elo" transform="translate(150 80) rotate(25)"/>
+
+        </g>
+
+        <!-- Corrente direita -->
+
+        <g class="corrente-direita">
+
+            <use href="#elo" transform="translate(350 10) rotate(-25)"/>
+            <use href="#elo" transform="translate(330 20) rotate(-25)"/>
+            <use href="#elo" transform="translate(310 30) rotate(-25)"/>
+            <use href="#elo" transform="translate(290 40) rotate(-25)"/>
+            <use href="#elo" transform="translate(270 50) rotate(-25)"/>
+            <use href="#elo" transform="translate(250 60) rotate(-25)"/>
+            <use href="#elo" transform="translate(230 70) rotate(-25)"/>
+            <use href="#elo" transform="translate(210 80) rotate(-25)"/>
+
+        </g>
+
+        <!-- Cadeado -->
+
+        <g class="cadeado">
+
+            <path
+                d="M160 108 V87 A20 20 0 0 1 200 87 V108"
+                fill="none"
+                stroke="url(#metal)"
+                stroke-width="9"
+            />
+
+            <rect
+                x="149" y="104"
+                width="62" height="57"
+                rx="5"
+                fill="url(#metal)"
+            />
+
+            <rect
+                x="155" y="110"
+                width="50" height="45"
+                rx="3"
+                fill="#241e1e"
+                stroke="#6d6059"
+            />
+
+            <circle
+                cx="180" cy="125"
+                r="6"
+                fill="#030303"
+            />
+
+            <path
+                d="M177 128 L173 143 H187 L183 128Z"
+                fill="#030303"
+            />
+
+        </g>
+
+    </svg>
+
+</div>
+
 
     <h2 class="frase-um">
         Não me ofereça a chave.
