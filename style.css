@@ -519,3 +519,63 @@ button:hover {
 
 }
 
+/* Refinamento ornamental */
+
+.carta {
+    position: relative;
+
+    border: 1px solid #650b19;
+
+    outline: 1px solid #390811;
+    outline-offset: 7px;
+
+    box-shadow:
+        0 0 40px #390811,
+        inset 0 0 60px #000000;
+}
+
+/* Ornamentos da carta */
+
+.ornamento {
+    width: 150px;
+    margin: 0 auto 20px;
+
+    filter: drop-shadow(0 0 12px #650b19);
+
+    animation: surgir 3s ease both;
+}
+
+.ornamento svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Letra capitular */
+
+.carta > p:first-of-type::first-letter {
+    float: left;
+
+    font-size: 65px;
+    line-height: 0.9;
+
+    color: #a31021;
+
+    margin-right: 8px;
+    margin-top: 6px;
+}
+
+/* Detalhe abaixo do título */
+
+.carta h2::after {
+    content: "◆ ───── ◆ ───── ◆";
+
+    display: block;
+
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #650b19;
+
+    margin-top: 20px;
+}
+
