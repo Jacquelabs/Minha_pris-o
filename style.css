@@ -149,3 +149,26 @@ button:hover {
     color: #ffffff;
     box-shadow: 0 0 25px #650b19;
 }
+
+/* Animação de abertura */
+
+.aba {
+    transform-origin: top;
+    transition: transform 1.5s ease;
+}
+
+.lacre {
+    transition: opacity 0.8s ease,
+                transform 0.8s ease;
+}
+
+.envelope {
+    overflow: visible;
+}
+
+/* Envelope aberto */
+
+.envelope.aberto .lacre {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(1.5);
+    }
