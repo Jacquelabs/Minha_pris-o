@@ -24,3 +24,15 @@ botao.addEventListener("click", function () {
     }, 1800);
 
 });
+
+
+const continuar = document.getElementById("continuar");
+const cenaFinal = document.getElementById("final");
+
+continuar.addEventListener("click", function () {
+
+    cenaFinal.hidden = false;
+
+    document.body.style.overflow = "hidden";
+
+});
