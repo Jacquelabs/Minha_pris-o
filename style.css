@@ -1,0 +1,151 @@
+/* Configurações gerais */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: radial-gradient(
+        ellipse at center,
+        #260509,
+        #050505 75%
+    );
+
+    color: #e5d8c5;
+    font-family: Georgia, serif;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Conteúdo principal */
+
+.container {
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: normal;
+    color: #a31021;
+    letter-spacing: 5px;
+}
+
+.subtitulo {
+    color: #9b8b80;
+    font-size: 12px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-top: 15px;
+}
+
+/* Envelope */
+
+.envelope {
+    width: 320px;
+    max-width: 80vw;
+    height: 210px;
+
+    background: #141214;
+    border: 1px solid #390811;
+
+    position: relative;
+    margin: 60px auto 40px;
+
+    box-shadow: 0 15px 50px #000000;
+
+    overflow: hidden;
+}
+
+/* Dobras do envelope */
+
+.envelope::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: #1c181a;
+
+    clip-path: polygon(
+        0 100%,
+        50% 35%,
+        100% 100%
+    );
+}
+
+/* Aba superior */
+
+.aba {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+
+    background: #242022;
+
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        50% 65%
+    );
+}
+
+/* Lacre de cera */
+
+.lacre {
+    position: absolute;
+    top: 65%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 55px;
+    height: 55px;
+
+    border-radius: 45% 50% 43% 48%;
+
+    background: radial-gradient(
+        #a31021,
+        #650b19,
+        #390811
+    );
+
+    border: 2px solid #650b19;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 30px;
+    font-style: italic;
+    color: #d8b6a0;
+
+    box-shadow: 0 4px 10px #000000;
+}
+
+/* Botão */
+
+button {
+    background: transparent;
+    color: #c9b5a5;
+
+    border: 1px solid #650b19;
+    padding: 14px 30px;
+
+    font-family: Georgia, serif;
+    font-size: 14px;
+    letter-spacing: 3px;
+
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+button:hover {
+    background: #650b19;
+    color: #ffffff;
+    box-shadow: 0 0 25px #650b19;
+}
